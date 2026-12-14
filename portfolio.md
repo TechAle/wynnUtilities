@@ -1,17 +1,18 @@
 ---
 name: Wynn Utilities
-tagline: Avvisi automatici sui dati pubblici di un gioco
-description: Quattro strumenti che leggono i dati pubblici di Wynncraft, un gioco di ruolo dentro Minecraft, e mandano avvisi su Discord quando succede qualcosa che ti riguarda, come un giocatore che entra nel tuo server, qualcuno che si comporta in modo sospetto o un oggetto da costruire con le statistiche che cerchi.
-highlight: Avvisi in tempo reale da dati pubblici
+tagline: Avvisi automatici da dati pubblici rumorosi
+description: Quattro strumenti in Python che leggono l'API pubblica di un gioco e mandano avvisi su Discord, con un client API scritto a mano. La parte difficile è stimare un comportamento da un dato rumoroso e incompleto.
+highlight: 4 strumenti · soglie tarate · Discord
 stack:
-  - Python
-languages: [Python]
+  linguaggi: [Python]
 types: [tool, automation, api]
 priority: 3
 status: finished
 start_date: 2022-05
 end_date: 2023-02
 ---
+
+Dati pubblici, rumorosi e incompleti, dove la parte difficile non è leggerli ma decidere quanto fidarsi.
 
 ## Contesto
 
@@ -66,6 +67,6 @@ Lo stalker sincronizza le richieste con il minuto dell'API, invece di interrogar
 
 ## Stato e limiti
 
-Progetto concluso, non più mantenuto: l'API del gioco è cambiata più volte e alcune parti non funzionano più.
+Progetto concluso: l'API del gioco è cambiata più volte e alcune parti non funzionano più.
 
 I limiti: il riconoscimento dei giocatori sospetti è una stima, quindi sbaglia in entrambe le direzioni, e va tarato sull'account e sulla classe; il programma richiede Python e un po' di configurazione per essere utile; e dipende da un'API pubblica che non garantisce stabilità.
