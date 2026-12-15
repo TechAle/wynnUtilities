@@ -5,6 +5,7 @@ description: Quattro strumenti in Python che leggono l'API pubblica di un gioco 
 highlight: 4 strumenti · soglie tarate · Discord
 stack:
   linguaggi: [Python]
+  backend: [Flask]
 types: [tool, automation, api]
 priority: 3
 status: finished
